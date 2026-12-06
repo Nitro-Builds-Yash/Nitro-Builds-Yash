@@ -16,7 +16,7 @@
 <img src="assets/hud/h-about.svg" width="100%" alt="The Origin" />
 
 I'm an **AI Developer at OMICS International** in Hyderabad and a B.Tech CSE (AI & ML) graduate (2026).
-I build **agentic RAG systems, document-intelligence engines and developer tools** — software that takes messy, unstructured input and returns answers you can trust.
+I build **agentic RAG systems, document-intelligence engines, developer tools and fault-tolerant backends** — software that takes messy, unstructured input and returns answers you can trust.
 
 <br/>
 
@@ -39,6 +39,7 @@ I build **agentic RAG systems, document-intelligence engines and developer tools
 <a href="https://github.com/Nitro-Builds-Yash/OmniChunk"><img src="assets/hud/card-omnichunk.svg" width="49%" alt="OmniChunk" /></a>
 <a href="https://github.com/Nitro-Builds-Yash/spindle"><img src="assets/hud/card-spindle.svg" width="49%" alt="Spindle" /></a>
 <img src="assets/hud/card-mimicmail.svg" width="49%" alt="MimicMail (private)" />
+<a href="https://github.com/Nitro-Builds-Yash/parikshahub"><img src="assets/hud/card-parikshahub.svg" width="49%" alt="ParikshaHub" /></a>
 </p>
 
 <br/>
