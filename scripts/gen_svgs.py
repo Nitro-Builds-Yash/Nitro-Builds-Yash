@@ -199,5 +199,4 @@ card("voxcode", "FLAGSHIP · AGENTS", "VOXCODE", "Voice-driven AI coding agent w
 card("omnichunk", "DOCUMENT AI", "OMNICHUNK", "Multi-modal chunking with zero information loss", "Python · Multi-modal", "03")
 card("spindle", "LIVE · AI COPILOT", "SPINDLE", "Real-time AI copilot for B2B cold calls", "React · Gemini · Supabase", "04")
 card("mimicmail", "AUTOMATION · PRIVATE", "MIMICMAIL", "Browser-driven outreach engine with live analytics", "Python · Playwright · Tkinter", "05")
-card("parikshahub", "DISTRIBUTED SYSTEMS", "PARIKSHAHUB", "Exam platform that survives crashes, retries & duplicates", "TypeScript · Postgres · Redis Streams · BullMQ", "06")
 print(sorted(os.listdir(OUT)))
