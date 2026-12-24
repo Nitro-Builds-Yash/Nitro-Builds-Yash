@@ -23,12 +23,12 @@
 
 <rect x=".5" y=".5" width="589" height="189" rx="12" fill="url(#card)" stroke="#2A2A2E"/>
 <rect x=".5" y=".5" width="589" height="189" rx="12" fill="url(#cglow)"/>
-<text x="562" y="172" text-anchor="end" class="t" font-size="120" fill="#FFFFFF" fill-opacity=".04">01</text>
+<text x="562" y="172" text-anchor="end" class="t" font-size="120" fill="#FFFFFF" fill-opacity=".04">02</text>
 <rect x="24" y="0" width="542" height="3" fill="url(#redbar)"/>
 <text x="32" y="46" class="bb" font-size="12" fill="#E11D2E" letter-spacing="3">FLAGSHIP · RAG</text>
 <text x="32" y="96" class="t" font-size="42" fill="#F5F5F4" letter-spacing="2">HALO</text>
-<text x="32" y="130" class="b" font-size="16" fill="#D4D4D8">Self-correcting PDF Q&amp;A with citations &amp; confidence</text>
-<text x="32" y="164" class="b" font-size="13" fill="#8A8A93" letter-spacing="1">Python · LangGraph · ChromaDB</text>
+<text x="32" y="130" class="b" font-size="16" fill="#D4D4D8">Self-correcting RAG that cites every sentence</text>
+<text x="32" y="164" class="b" font-size="13" fill="#8A8A93" letter-spacing="1">LangGraph · ChromaDB · FastAPI · 140+ tests</text>
 <g transform="translate(528,26)"><circle cx="14" cy="14" r="16" fill="none" stroke="#2A2A2E"/>
 <text x="14" y="21" text-anchor="middle" class="b" font-size="18" fill="#D4D4D8">→</text></g>
 </svg>

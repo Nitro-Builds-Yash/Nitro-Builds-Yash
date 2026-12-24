@@ -1,12 +1,13 @@
 <div align="center">
 
-<a href="https://athotayashwanth.vercel.app"><img src="assets/hud/hero.svg" width="100%" alt="Yashwanth — AI Developer" /></a>
+<a href="https://athotayashwanth.vercel.app"><img src="assets/hud/hero.svg" width="100%" alt="Yashwanth — AI Engineer" /></a>
 
-<img src="assets/hud/xp.svg" width="100%" alt="Level 22 · AI Developer · next rank: Senior Developer" />
+<img src="assets/hud/xp.svg" width="100%" alt="Level 22 · AI Engineer · next rank: Senior Developer" />
 
 <a href="https://athotayashwanth.vercel.app"><img src="https://img.shields.io/badge/Portfolio-141416?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://linkedin.com/in/athota-yashwanth"><img src="https://img.shields.io/badge/LinkedIn-141416?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:yashwanthchowdhury749@gmail.com"><img src="https://img.shields.io/badge/Email-141416?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://athotayashwanth.vercel.app/Athota_Yashwanth_Resume.pdf"><img src="https://img.shields.io/badge/Resume-141416?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+<a href="mailto:yashwanthathota@gmail.com"><img src="https://img.shields.io/badge/Email-141416?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=Nitro-Builds-Yash&label=Views&color=E11D2E&style=for-the-badge" alt="Profile views" />
 
 </div>
@@ -15,8 +16,9 @@
 
 <img src="assets/hud/h-about.svg" width="100%" alt="The Origin" />
 
-I'm an **AI Developer at OMICS International** in Hyderabad and a B.Tech CSE (AI & ML) graduate (2026).
-I build **agentic RAG systems, document-intelligence engines, developer tools and fault-tolerant backends** — software that takes messy, unstructured input and returns answers you can trust.
+I'm an **AI Engineer** from Hyderabad and a B.Tech CSE (AI & ML) graduate (2026), working across **data engineering, full stack, Generative AI and cloud**.
+At **OMICS International** I replaced a manual research-publishing workflow with **Python ETL pipelines** that turn 15,000+ papers into structured records, backed by indexed MySQL/MongoDB schemas for 100K+ authors and FastAPI vector-search services.
+On my own I build **RAG systems, AI agents and MCP servers** — software that takes messy input and returns answers you can trust — deployed with **AWS, Azure, Docker and CI/CD**.
 
 <br/>
 
@@ -24,8 +26,8 @@ I build **agentic RAG systems, document-intelligence engines, developer tools an
 
 | | Quest | |
 |:--:|---|---|
-| 🔴 | **Self-Corrective RAG** — answers that grade, retry and cite themselves | *in progress* |
-| 🔴 | **Voice-Driven Coding Agent** — plan, search and edit code by voice | *in progress* |
+| ✅ | **Self-Corrective RAG** — answers that grade, retry and cite themselves ([halo](https://github.com/Nitro-Builds-Yash/halo)) | *shipped* |
+| ✅ | **Voice-Driven Coding Agent** — plan, search and edit code by voice ([voxcode](https://github.com/Nitro-Builds-Yash/voxcode)) | *shipped* |
 | ⚪ | **Graph RAG with Neo4j** — knowledge graphs for complex reasoning | *next* |
 | ⚪ | **Multi-Agent Orchestration** — async agents that reach consensus | *next* |
 
@@ -34,16 +36,17 @@ I build **agentic RAG systems, document-intelligence engines, developer tools an
 <img src="assets/hud/h-cases.svg" width="100%" alt="Featured Work" />
 
 <p align="center">
-<a href="https://github.com/Nitro-Builds-Yash/halo"><img src="assets/hud/card-halo.svg" width="49%" alt="halo" /></a>
-<a href="https://github.com/Nitro-Builds-Yash/voxcode"><img src="assets/hud/card-voxcode.svg" width="49%" alt="voxcode" /></a>
-<img src="assets/hud/card-mimicmail.svg" width="49%" alt="MimicMail (private)" />
+<a href="https://github.com/Nitro-Builds-Yash/voxcode"><img src="assets/hud/card-voxcode.svg" width="49%" alt="VoxCode" /></a>
+<a href="https://github.com/Nitro-Builds-Yash/halo"><img src="assets/hud/card-halo.svg" width="49%" alt="Halo" /></a>
+<a href="https://github.com/Nitro-Builds-Yash/OmniChunk"><img src="assets/hud/card-omnichunk.svg" width="49%" alt="OmniChunk" /></a>
+<a href="https://github.com/Nitro-Builds-Yash/Aetherium-Simulation"><img src="assets/hud/card-aetherium.svg" width="49%" alt="Aetherium Simulation" /></a>
 </p>
 
 <br/>
 
 <img src="assets/hud/h-stack.svg" width="100%" alt="Arsenal" />
 
-<img src="assets/hud/credits.svg" width="100%" alt="Python, Rust, Go, TypeScript, Java, PyTorch, TensorFlow, LangChain, LangGraph, FastAPI, Flask, Spring Boot, PostgreSQL, MongoDB, Redis, ChromaDB, Docker, Git, Postman" />
+<img src="assets/hud/credits.svg" width="100%" alt="Python, JavaScript, SQL, Rust (PyO3), LangChain, LangGraph, OpenAI, Bedrock, MCP, FastAPI, Node.js, Express, React, MySQL, MongoDB, Redis, Qdrant, ChromaDB, AWS, Azure, Docker, GitHub Actions" />
 
 <br/>
 

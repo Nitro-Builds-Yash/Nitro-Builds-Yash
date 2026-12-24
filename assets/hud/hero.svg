@@ -41,8 +41,8 @@
 <rect x="520" y="262" width="160" height="4" fill="url(#redbar)" class="in" style="animation-delay:1s">
   <animate attributeName="width" values="160;220;160" dur="4s" begin="1.2s" repeatCount="indefinite"/>
   <animate attributeName="x" values="520;490;520" dur="4s" begin="1.2s" repeatCount="indefinite"/></rect>
-<text x="600" y="304" text-anchor="middle" class="bb in" font-size="20" fill="#D4D4D8" letter-spacing="7" style="animation-delay:1.2s">AI DEVELOPER  ·  AGENTIC SYSTEMS  ·  RAG ENGINEERING</text>
-<text x="600" y="340" text-anchor="middle" class="b in" font-size="13" fill="#8A8A93" letter-spacing="5" style="animation-delay:1.6s">OMICS INTERNATIONAL   ·   HYDERABAD   ·   NOW SHOWING</text>
+<text x="600" y="304" text-anchor="middle" class="bb in" font-size="20" fill="#D4D4D8" letter-spacing="7" style="animation-delay:1.2s">AI ENGINEER  ·  DATA  ·  FULL STACK  ·  GENAI  ·  CLOUD</text>
+<text x="600" y="340" text-anchor="middle" class="b in" font-size="13" fill="#8A8A93" letter-spacing="5" style="animation-delay:1.6s">HYDERABAD   ·   OPEN TO WORK   ·   NOW SHOWING</text>
 </g>
 <rect x=".5" y=".5" width="1199" height="419" rx="14" fill="none" stroke="#2A2A2E"/>
 </svg>

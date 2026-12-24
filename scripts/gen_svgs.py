@@ -113,8 +113,8 @@ def hero():
 <rect x="520" y="262" width="160" height="4" fill="url(#redbar)" class="in" style="animation-delay:1s">
   <animate attributeName="width" values="160;220;160" dur="4s" begin="1.2s" repeatCount="indefinite"/>
   <animate attributeName="x" values="520;490;520" dur="4s" begin="1.2s" repeatCount="indefinite"/></rect>
-<text x="600" y="304" text-anchor="middle" class="bb in" font-size="20" fill="{SOFT}" letter-spacing="7" style="animation-delay:1.2s">AI DEVELOPER  ·  AGENTIC SYSTEMS  ·  RAG ENGINEERING</text>
-<text x="600" y="340" text-anchor="middle" class="b in" font-size="13" fill="{DIM}" letter-spacing="5" style="animation-delay:1.6s">OMICS INTERNATIONAL   ·   HYDERABAD   ·   NOW SHOWING</text>
+<text x="600" y="304" text-anchor="middle" class="bb in" font-size="20" fill="{SOFT}" letter-spacing="7" style="animation-delay:1.2s">AI ENGINEER  ·  DATA  ·  FULL STACK  ·  GENAI  ·  CLOUD</text>
+<text x="600" y="340" text-anchor="middle" class="b in" font-size="13" fill="{DIM}" letter-spacing="5" style="animation-delay:1.6s">HYDERABAD   ·   OPEN TO WORK   ·   NOW SHOWING</text>
 </g>
 <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="14" fill="none" stroke="{LINE}"/>"""
     svg("hero.svg", w, h, body)
@@ -126,7 +126,7 @@ def xp():
 <rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="12" fill="url(#card)" stroke="{LINE}"/>
 <text x="36" y="62" class="t" font-size="34" fill="{WHITE}" letter-spacing="2">LVL 22</text>
 <text x="170" y="42" class="bb" font-size="12" fill="{DIM}" letter-spacing="3">CLASS</text>
-<text x="170" y="64" class="bb" font-size="17" fill="{SOFT}">AI Developer</text>
+<text x="170" y="64" class="bb" font-size="17" fill="{SOFT}">AI Engineer</text>
 <rect x="340" y="38" width="640" height="12" rx="6" fill="#232327"/>
 <rect x="340" y="38" width="0" height="12" rx="6" fill="url(#redbar)">
   <animate attributeName="width" from="0" to="{640*pct:.0f}" begin=".3s" dur="1.6s" fill="freeze"/></rect>
@@ -173,11 +173,11 @@ def footer():
 
 def credits():
     w, h = 1200, 300
-    rows = [("STARRING", "Python  ·  Rust  ·  Go  ·  TypeScript  ·  Java"),
-            ("AI DIRECTION", "PyTorch  ·  TensorFlow  ·  LangChain  ·  LangGraph"),
-            ("BACKEND CREW", "FastAPI  ·  Flask  ·  Spring Boot"),
-            ("DATA & EFFECTS", "PostgreSQL  ·  MongoDB  ·  Redis  ·  ChromaDB"),
-            ("PRODUCTION", "Docker  ·  Git  ·  Postman")]
+    rows = [("STARRING", "Python  ·  JavaScript  ·  SQL  ·  Rust (PyO3)"),
+            ("AI DIRECTION", "LangChain  ·  LangGraph  ·  OpenAI  ·  Bedrock  ·  MCP"),
+            ("FULL STACK CREW", "FastAPI  ·  Node.js  ·  Express  ·  React"),
+            ("DATA & EFFECTS", "MySQL  ·  MongoDB  ·  Redis  ·  Qdrant  ·  ChromaDB"),
+            ("PRODUCTION", "AWS  ·  Azure  ·  Docker  ·  GitHub Actions")]
     body = f"""<clipPath id="cc"><rect width="{w}" height="{h}" rx="14"/></clipPath>
 <g clip-path="url(#cc)"><rect width="{w}" height="{h}" fill="url(#vig)"/><rect width="{w}" height="{h}" fill="url(#glow)"/></g>"""
     for i, (role, names) in enumerate(rows):
@@ -194,7 +194,8 @@ hero(); xp(); footer(); credits()
 for a in [("about", "01", "THE ORIGIN"), ("quests", "02", "CURRENT QUESTS"),
           ("cases", "03", "FEATURED WORK"), ("stack", "04", "ARSENAL"), ("stats", "05", "BY THE NUMBERS")]:
     header(*a)
-card("halo", "FLAGSHIP · RAG", "HALO", "Self-correcting PDF Q&A with citations & confidence", "Python · LangGraph · ChromaDB", "01")
-card("voxcode", "FLAGSHIP · AGENTS", "VOXCODE", "Voice-driven AI coding agent with live diffs", "Python · Hybrid search · STT/TTS", "02")
-card("mimicmail", "AUTOMATION · PRIVATE", "MIMICMAIL", "Browser-driven outreach engine with live analytics", "Python · Playwright · Tkinter", "05")
+card("voxcode", "FLAGSHIP · AGENTS · MCP", "VOXCODE", "Voice-driven coding agent · recall@5 0.47 → 0.67", "Python · FastAPI · Qdrant · Whisper · 260+ tests", "01")
+card("halo", "FLAGSHIP · RAG", "HALO", "Self-correcting RAG that cites every sentence", "LangGraph · ChromaDB · FastAPI · 140+ tests", "02")
+card("omnichunk", "DATA · INGESTION", "OMNICHUNK", "Multimodal chunking · recall@3 1.00 vs 0.67", "Docling · NetworkX · Rust core · 180+ tests", "03")
+card("aetherium", "FULL STACK · MERN", "AETHERIUM", "Crypto simulator with mining, staking & live prices", "React · Node · MongoDB · Socket.IO · 36 tests", "04")
 print(sorted(os.listdir(OUT)))
