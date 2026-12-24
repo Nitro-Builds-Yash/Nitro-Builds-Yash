@@ -174,9 +174,9 @@ def footer():
 def credits():
     w, h = 1200, 300
     rows = [("STARRING", "Python  ·  JavaScript  ·  SQL  ·  Rust (PyO3)"),
-            ("AI DIRECTION", "LangChain  ·  LangGraph  ·  OpenAI  ·  Bedrock  ·  MCP"),
+            ("AI DIRECTION", "LangChain  ·  LangGraph  ·  OpenAI  ·  Ollama  ·  Bedrock  ·  MCP"),
             ("FULL STACK CREW", "FastAPI  ·  Node.js  ·  Express  ·  React"),
-            ("DATA & EFFECTS", "MySQL  ·  MongoDB  ·  Redis  ·  Qdrant  ·  ChromaDB"),
+            ("DATA & EFFECTS", "MySQL  ·  MongoDB  ·  Redis  ·  Qdrant  ·  ChromaDB  ·  Neo4j"),
             ("PRODUCTION", "AWS  ·  Azure  ·  Docker  ·  GitHub Actions")]
     body = f"""<clipPath id="cc"><rect width="{w}" height="{h}" rx="14"/></clipPath>
 <g clip-path="url(#cc)"><rect width="{w}" height="{h}" fill="url(#vig)"/><rect width="{w}" height="{h}" fill="url(#glow)"/></g>"""
@@ -194,8 +194,8 @@ hero(); xp(); footer(); credits()
 for a in [("about", "01", "THE ORIGIN"), ("quests", "02", "CURRENT QUESTS"),
           ("cases", "03", "FEATURED WORK"), ("stack", "04", "ARSENAL"), ("stats", "05", "BY THE NUMBERS")]:
     header(*a)
-card("voxcode", "FLAGSHIP · AGENTS · MCP", "VOXCODE", "Voice-driven coding agent · recall@5 0.47 → 0.67", "Python · FastAPI · Qdrant · Whisper · 260+ tests", "01")
-card("halo", "FLAGSHIP · RAG", "HALO", "Self-correcting RAG that cites every sentence", "LangGraph · ChromaDB · FastAPI · 140+ tests", "02")
-card("omnichunk", "DATA · INGESTION", "OMNICHUNK", "Multimodal chunking · recall@3 1.00 vs 0.67", "Docling · NetworkX · Rust core · 180+ tests", "03")
-card("aetherium", "FULL STACK · MERN", "AETHERIUM", "Crypto simulator with mining, staking & live prices", "React · Node · MongoDB · Socket.IO · 36 tests", "04")
+card("voxcode", "FLAGSHIP · AGENTS · MCP", "VOXCODE", "Voice coding agent · patches tested in a sandbox", "Python · Ollama + 5 providers · Rust BM25 157x faster", "01")
+card("halo", "FLAGSHIP · RAG · LIVE DEMO", "HALO", "Cites every sentence · top-3 hit rate 0.88 → 1.00", "LangGraph · Chroma + BM25 · Rust core · MCP", "02")
+card("omnichunk", "DATA · INGESTION", "OMNICHUNK", "Structure-aware chunking · recall@3 0.67 → 1.00", "Docling · PDFs, sheets & audio · Qdrant · Neo4j", "03")
+card("aetherium", "FULL STACK · MERN", "AETHERIUM", "Real SHA-256 mining · double-spend-proof transfers", "React · Express · MongoDB · Socket.IO · CI", "04")
 print(sorted(os.listdir(OUT)))

@@ -42,11 +42,17 @@ On my own I build **RAG systems, AI agents and MCP servers** — software that t
 <a href="https://github.com/Nitro-Builds-Yash/Aetherium-Simulation"><img src="assets/hud/card-aetherium.svg" width="49%" alt="Aetherium Simulation" /></a>
 </p>
 
+<p align="center">
+<a href="https://nitro-builds-yash.github.io/halo/"><b>▶ Try the Halo live demo</b></a> &nbsp;·&nbsp;
+<a href="https://github.com/Nitro-Builds-Yash/MimicMail">MimicMail</a> — browser-driven email outreach with Playwright &nbsp;·&nbsp;
+<a href="https://github.com/Nitro-Builds-Yash/Nitro-Builds-Yash.github.io">Portfolio site</a> — plain HTML/CSS/JS with a canvas arcade
+</p>
+
 <br/>
 
 <img src="assets/hud/h-stack.svg" width="100%" alt="Arsenal" />
 
-<img src="assets/hud/credits.svg" width="100%" alt="Python, JavaScript, SQL, Rust (PyO3), LangChain, LangGraph, OpenAI, Bedrock, MCP, FastAPI, Node.js, Express, React, MySQL, MongoDB, Redis, Qdrant, ChromaDB, AWS, Azure, Docker, GitHub Actions" />
+<img src="assets/hud/credits.svg" width="100%" alt="Python, JavaScript, SQL, Rust (PyO3), LangChain, LangGraph, OpenAI, Ollama, Bedrock, MCP, FastAPI, Node.js, Express, React, MySQL, MongoDB, Redis, Qdrant, ChromaDB, Neo4j, AWS, Azure, Docker, GitHub Actions" />
 
 <br/>
 

@@ -27,8 +27,8 @@
 <rect x="24" y="0" width="542" height="3" fill="url(#redbar)"/>
 <text x="32" y="46" class="bb" font-size="12" fill="#E11D2E" letter-spacing="3">DATA · INGESTION</text>
 <text x="32" y="96" class="t" font-size="42" fill="#F5F5F4" letter-spacing="2">OMNICHUNK</text>
-<text x="32" y="130" class="b" font-size="16" fill="#D4D4D8">Multimodal chunking · recall@3 1.00 vs 0.67</text>
-<text x="32" y="164" class="b" font-size="13" fill="#8A8A93" letter-spacing="1">Docling · NetworkX · Rust core · 180+ tests</text>
+<text x="32" y="130" class="b" font-size="16" fill="#D4D4D8">Structure-aware chunking · recall@3 0.67 → 1.00</text>
+<text x="32" y="164" class="b" font-size="13" fill="#8A8A93" letter-spacing="1">Docling · PDFs, sheets &amp; audio · Qdrant · Neo4j</text>
 <g transform="translate(528,26)"><circle cx="14" cy="14" r="16" fill="none" stroke="#2A2A2E"/>
 <text x="14" y="21" text-anchor="middle" class="b" font-size="18" fill="#D4D4D8">→</text></g>
 </svg>

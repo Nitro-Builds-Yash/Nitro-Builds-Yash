@@ -27,8 +27,8 @@
 <rect x="24" y="0" width="542" height="3" fill="url(#redbar)"/>
 <text x="32" y="46" class="bb" font-size="12" fill="#E11D2E" letter-spacing="3">FLAGSHIP · AGENTS · MCP</text>
 <text x="32" y="96" class="t" font-size="42" fill="#F5F5F4" letter-spacing="2">VOXCODE</text>
-<text x="32" y="130" class="b" font-size="16" fill="#D4D4D8">Voice-driven coding agent · recall@5 0.47 → 0.67</text>
-<text x="32" y="164" class="b" font-size="13" fill="#8A8A93" letter-spacing="1">Python · FastAPI · Qdrant · Whisper · 260+ tests</text>
+<text x="32" y="130" class="b" font-size="16" fill="#D4D4D8">Voice coding agent · patches tested in a sandbox</text>
+<text x="32" y="164" class="b" font-size="13" fill="#8A8A93" letter-spacing="1">Python · Ollama + 5 providers · Rust BM25 157x faster</text>
 <g transform="translate(528,26)"><circle cx="14" cy="14" r="16" fill="none" stroke="#2A2A2E"/>
 <text x="14" y="21" text-anchor="middle" class="b" font-size="18" fill="#D4D4D8">→</text></g>
 </svg>
